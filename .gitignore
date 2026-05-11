@@ -1,0 +1,29 @@
+# Variáveis de ambiente e segredos — NUNCA commitar
+.env
+.env.local
+.env.*.local
+
+# Cache de pools geradas
+.cache/
+
+# Ambiente virtual Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Outputs gerados — pools JSON produzidas pelo script
+output/
+pool_palavras.json
+*.json.bak
+
+# Pastas de trabalho locais
+gemini/
+
+# Ficheiros de IDE e sistema
+.windsurf/
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
